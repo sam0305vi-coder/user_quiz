@@ -1,0 +1,5 @@
+{
+  "name": "QuizMaster Live",
+  "description": "A real-time, game-like student portal for live quiz sessions with leaderboard and instant feedback.",
+  "requestFramePermissions": []
+}
